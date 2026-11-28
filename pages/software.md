@@ -24,6 +24,7 @@ permalink: /software/
 - [**DeSCOPE**](https://github.com/wanglabtongji/DeSCOPE) &nbsp; is a single-cell perturbation prediction framework designed for scRNA-seq, scATAC-seq, and general single-cell–level perturbation modeling.
 - [**SELINA**](https://github.com/wanglabtongji/SELINA.py) &nbsp; is a deep learning-based framework for cell-type annotation of human scRNA-seq data using large-scale curated references. 
 - [**SCREE**](https://github.com/wanglabtongji/SCREE) &nbsp; is a workflow to perform quality control and analyses of multimodal single-cell CRISPR screen datasets.
+- [**PeriClock**](https://github.com/wanglabtongji/PeriClock) &nbsp; is an interpretable immune aging clock that integrates PBMC cell-subtype proportions and gene expression for immune age prediction and in silico perturbation analysis.
 
 #### Single Cell Data Resources
 - [**MetroTIME**](http://wanglab-compbio.cn/MetroTIME/) &nbsp; serves as a comprehensive resource detailing the metabolic heterogeneities and their associated regulomes in pan-cancer fibroblasts and myeloid cells.
