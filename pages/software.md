@@ -1,4 +1,4 @@
----
+<img width="2535" height="1131" alt="image" src="https://github.com/user-attachments/assets/0a4a5d9c-bb91-445b-8494-bb293500163b" />---
 layout: news
 title: Software
 subtitle: Softwares in Wang Lab
@@ -25,4 +25,4 @@ permalink: /software/
 #### Virtual Cell Modeling For Cell and Gene Therapy
 - [**DeSCOPE**](https://github.com/wanglabtongji/DeSCOPE) &nbsp; is a single-cell perturbation prediction framework designed for scRNA-seq, scATAC-seq, and general single-cell–level perturbation modeling.
 - [**SCREE**](https://github.com/wanglabtongji/SCREE) &nbsp; is a workflow to perform quality control and analyses of multimodal single-cell CRISPR screen datasets.
-- [**PeriClock**](https://github.com/wanglabtongji/DeSCOPE) &nbsp; is an interpretable immune aging clock that integrates PBMC cell-subtype proportions and gene expression for immune age prediction and in silico perturbation analysis.
+- [**PeriClock**](https://github.com/wanglabtongji/PeriClock) &nbsp; is an interpretable immune aging clock that integrates PBMC cell-subtype proportions and gene expression for immune age prediction and in silico perturbation analysis.
